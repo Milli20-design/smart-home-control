@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Smart Home Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dashboard">
+  <header>
+    <h1>Smart Home Control</h1>
+    <div id="connection-status">.SYSTEM ONLINE</div>
+  </header>
+  <div class="grid">
+    <div class="card">
+      <h3>Living Room</h3>
+      <button onclick="toggle('living-room')">Toggle Power</button>
+      <p>Status:<span id="living-room-status"class="off">OFF</span></p>
+    </div>
+    <div class="card">
+      <h3>Kitchen</h3>
+      <button onclick="toggle('kitchen')">Toggle Power</button>
+      <p>Status:<span id="kitchen-status" class="off">OFF</span></p>
+    </div>
+  </div>
+  <div class="log-container">
+    <h3>System Activity Log(CLI Mode)</h3>
+    <pre id="log-output">--Initializing System...--</pre>
+  </div>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
